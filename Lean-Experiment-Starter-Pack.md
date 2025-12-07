@@ -18,12 +18,6 @@ Before you build any solution, you should be able to fill out the following temp
 ## Hypothesis
 By providing [user type] with [solution], it's expected that [measurable that proves success].  
 
-## Quick Pitch:
-Each bullet point should be a sentence or two:
-* Problem (Who has the problem? How often is it happening? Why is it happening?)
-* What is the impact? (i.e., it can take an additional hour to complete this task because users are [workaround])
-* Solution & anticipated outcome
-
 ## Problem Statement(s)
 **As a** [User type]  
 **I want to** [outcome]  
@@ -31,7 +25,7 @@ Each bullet point should be a sentence or two:
 **But** [current pain point]  
 **Which results in** [Negative measurable outcome]  
 
-## Quick Pitch:
+## Quick Pitch
 Each bullet point should be a sentence or two:
 * Problem (Who has the problem? How often is it happening? Why is it happening?)
 * What is the impact? (i.e., it can take an additional hour to complete this task because users are [workaround])
