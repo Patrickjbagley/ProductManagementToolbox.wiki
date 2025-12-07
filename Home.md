@@ -52,7 +52,7 @@ I've exported my templates to PDFs for reference. If you use FigJam, this does a
 * [Prioritization exercises](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Prioritization)
 * [Lean experiment starter pack](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Lean-Experiment-Start-Pack)
   * The essentials for selling your pitch to solve a problem.
-* User story template and guidance
+* [User story template and guidance] (https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Story-Writing)
   * I've used other story frameworks, and none have had close to the success in getting accurate deliverables back than this framework.
 * Visioning exercise
 * Alignment exercise
