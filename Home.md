@@ -3,10 +3,10 @@ Below you'll find a few thoughts, resources, and tools I've collected/compiled d
 
 ## Product Mindset & Parting Thoughts
 
-Why Have a Product Mindset?
-When the landscape around you is changing rapidly, you need a quick way to respond. We see tech advances, policy and legal changes, and literal human migration patterns change the needs of our organization on a regular basis. What we envision as a "solution" may not work in the landscape we find ourselves in a few weeks, months, or years from now. To mitigate this risk, we focus on a solution-free vision and deliver value quickly through small iterations toward this vision. The solutions we build should be problem-focused and generalizable so we can solve that problem for as many people as possible, and shifting the details as the landscape shifts is easy because they're generalized. Finally, we regularly re-evaluate how well our solutions are working and make changes as needed.
+### Why Have a Product Mindset?
+When the landscape around you is changing rapidly, you need a quick way to respond. We see tech advances, policy and legal changes, and actual human migration patterns changing the needs of our organization on a regular basis. What we envision as a "solution" may not work in the landscape we find ourselves in a few weeks, months, or years from now. To mitigate this risk, we focus on a solution-free vision and deliver value quickly through small iterations toward this vision. The solutions we build should be problem-focused and generalizable so we can solve that problem for as many people as possible, and shifting the details as the landscape shifts is easy because they're generalized. Finally, we regularly re-evaluate how well our solutions are working and make changes as needed.
 
-Simply put, a product mindset allows for rapid flexibility in the structures you're building, enabling just-in-time reactions to ever-changing circumstances around you.
+Simply put, a product mindset enables rapid flexibility in the structures you're building, enabling just-in-time responses to ever-changing circumstances.
 
 ### Product Mindset
 * **Set a vision.** Know what problem you want to have solved 5 years from now. If you don't know where you're headed, how can you tell if you're going in the right direction?
