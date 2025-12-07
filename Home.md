@@ -45,8 +45,8 @@ These are the things I've seen work well to help a team be as successful as poss
 * **Outcomes are for leaders, too:** When you reach a leadership role, your job changes. You're no longer in charge of fixing something; you're in charge of making sure your team can fix something. Remember when your boss told you what to do, and you thought it was a bad idea? The people you lead will feel that too. Please give them the outcome and help them reach the best conclusion for themselves, and be open to solutions that look different from yours as long as they achieve the outcomes you set.
 
 
-## PM Toolbox Templates (PDFs)
-I've exported my templates to PDFs for reference. If you use FigJam, this does a pretty good job of importing correctly if you tell Figma the PDF is from Mural.
+## PM Toolbox Templates 
+This is a WIP as I migrate old PDFs into GitHub; if it's hyperlinked, it's been migrated! 
 * [Outcome-oriented roadmap](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Roadmap-Philosophy)
   * Prioritize OUTCOMES, then find a solution within your constraints. Set a metric to achieve for each outcome, and prioritization should be easy.
 * [Prioritization exercises](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Prioritization)
