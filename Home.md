@@ -30,7 +30,7 @@ Simply put, a product mindset enables rapid flexibility in the structures you're
     * Measure, measure, measure.
   * Repeat
 * **Use a product mindset for EVERYTHING**—staffing issues, restructuring, team norming, improving meeting effectiveness, etc. If you can name it, it benefits from having assumptions challenged, setting a goal, running experiments, and being open-minded on the way to achieving your goal.
-  * This PDF is a presentation I gave on this philosophy—you might miss some details because I'm not walking you through it, but there's still a lot of easily understood material!
+  * This PDF (TBD) is a presentation I gave on this philosophy—you might miss some details because I'm not walking you through it, but there's still a lot of easily understood material!
 
 ### Parting Thoughts
 In IT, the vision we should hold for ourselves is to "Leverage technology to allow USCIS staff to meet beneficiary demand by building solutions ONCE that work for everyone." 
