@@ -33,7 +33,7 @@ Simply put, a product mindset enables rapid flexibility in the structures you're
   * This PDF (TBD) is a presentation I gave on this philosophy—you might miss some details because I'm not walking you through it, but there's still a lot of easily understood material!
 
 ### Parting Thoughts
-In IT, the vision we should hold for ourselves is to "Leverage technology to allow USCIS staff to meet beneficiary demand by building solutions ONCE that work for everyone." 
+In IT, the vision we should hold for ourselves is to "Leverage technology to allow all staff to meet demand by building solutions ONCE that work for everyone." 
 
 ## Teaming
 These are the things I've seen work well to help a team be as successful as possible:
