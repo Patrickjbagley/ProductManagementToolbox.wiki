@@ -49,7 +49,7 @@ These are the things I've seen work well to help a team be as successful as poss
 I've exported my templates to PDFs for reference. If you use FigJam, this does a pretty good job of importing correctly if you tell Figma the PDF is from Mural.
 * [Outcome-oriented roadmap](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Roadmap-Philosophy)
   * Prioritize OUTCOMES, then find a solution within your constraints. Set a metric to achieve for each outcome, and prioritization should be easy.
-* Prioritization exercises
+* [Prioritization exercises](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/Prioritization)
 * Lean experiment starter pack
   * The essentials for selling your pitch to solve a problem.
 * User story template and guidance
