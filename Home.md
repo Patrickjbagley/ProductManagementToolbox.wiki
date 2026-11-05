@@ -59,7 +59,7 @@ This is a WIP as I migrate old PDFs into GitHub; if it's hyperlinked, it's been 
   * Not sure where to go next? Have many problems to fix and are having trouble prioritizing? Are people disagreeing on direction? Use this. It will take a few hours of collaboration, but you'll set yourself up for 6+ months of success.
 * Team Norming
   * This is a collection of exercises for a team to get to know one another—you can do one, all, or none!
-* MVPs
+* [MVPs](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki/MVPs)
   * What is an MVP? What kinds of MVPs have already been identified? What are the benefits and pitfalls of different types of MVPs? I got your answers right here.
   * This is actually taken from the book The Startup Way by Eric Ries; I can't take credit for this.
 
